@@ -1,4 +1,7 @@
-# KerneTile-Core
+# KerneTile-Core (Archived)
+
+> **本仓库已合并至主仓库 [Laster-dev/KerneTile](https://github.com/Laster-dev/KerneTile) 的 `core/` 目录并停止单独维护。**
+> 后续所有内核开发、Issue 与发版均在主仓库统一进行。
 
 KerneTile 2D 瓦片光栅化与 GPU Compute 绘制内核。
 
